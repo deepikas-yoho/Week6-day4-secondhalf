@@ -1,0 +1,6 @@
+﻿venv/
+__pycache__/
+qdrant_db/
+data/embedding_cache.sqlite
+data/embeddings.npy
+.env
